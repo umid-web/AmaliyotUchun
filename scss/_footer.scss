@@ -1,0 +1,354 @@
+.footer {
+    background-color: $brend-color;
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+
+        .info {
+            display: flex;
+            width: 100%;
+            justify-content: space-between;
+            padding: 40px 0 70px;
+
+            .search {
+                display: flex;
+                flex-direction: column;
+                width: 35%;
+
+                .search__tit {
+                    @include font(500, 20, 1.2);
+                    color: $border-color;
+                }
+
+                .inputs {
+                    display: flex;
+                    align-items: center;
+                    background-color: #2C2C2E;
+                    border-radius: 12px;
+                    width: 100%;
+                    margin-top: 20px;
+
+                    .inputs__input {
+                        display: flex;
+                        outline: none;
+                        border: none;
+                        background-color: #2C2C2E;
+                        width: 70%;
+                        padding: 10px;
+                        border-radius: 12px;
+                    }
+
+                    .inputs__btn {
+                        display: flex;
+                        outline: none;
+                        border: none;
+                        color: $border-color;
+                        background-color: #0A84FF;
+                        text-align: center;
+                        align-items: center;
+                        justify-content: center;
+                        padding: 10px;
+                        border-radius: 50px;
+                        width: 30%;
+                    }
+                }
+            }
+
+            ul {
+                display: flex;
+                flex-direction: column;
+                width: 20%;
+
+                li {
+                    margin-bottom: 17px;
+
+                    a {
+                        @include font(400, 20, 1);
+                        color: $border-color;
+
+                        &:hover {
+                            transform: scale(1.1);
+                        }
+                    }
+                }
+            }
+
+
+        }
+
+
+        .bottom {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 0 50px;
+border-top: 1px solid $border-color;
+            .left {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 50%;
+
+                .logo {
+                    width: 90px;
+                }
+
+                ul {
+                    display: flex;
+                    align-items: center;
+                    width: 70%;
+                    justify-content: space-between;
+
+                    li {
+                        width: 40%;
+
+                        a {
+                            @include font(400, 16, 1.5);
+                            color: $border-color;
+                        }
+                    }
+                }
+            }
+
+            .social-media {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 20%;
+
+                .fa-square-instagram,
+                .fa-square-twitter,
+                .fa-telegram,
+                .fa-square-youtube,
+                .fa-envelope {
+                    width: 25px;
+                    color: $border-color;
+                    font-size: 24px;
+                }
+            }
+        }
+    }
+}
+
+
+
+
+
+
+@media(max-width:990px){
+    .footer {
+    background-color: $brend-color;
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+
+        .info {
+            display:flex;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: space-between;
+            padding: 40px 0 70px;
+
+            .search {
+                display: flex;
+                flex-direction: column;
+                width: 40%;
+margin-bottom: 50px;
+            }
+
+            ul {
+                display: flex;
+                flex-direction: column;
+                width: 22%;
+                li{
+                    a{
+                        @include font(400, 18, 1);  
+                    }
+                }
+            }
+        }
+
+
+        .bottom {
+            display: flex;
+            padding: 20px 0 40px;
+            .left {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 50%;
+
+                .logo {
+                    width: 90px;
+                }
+
+                ul {
+                    display: flex;
+                    align-items: center;
+                    width: 70%;
+                    justify-content: space-between;
+
+                    li {
+                        width: 47%;
+                    }
+                }
+            }
+
+            .social-media {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 25%;
+            }
+        }
+    }
+}
+}
+
+
+
+
+
+
+@media(max-width:769px){
+    .footer {
+    background-color: $brend-color;
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+
+        .info {
+            display:flex;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: space-between;
+            padding: 40px 0 70px;
+
+            .search {
+                display: flex;
+                flex-direction: column;
+                width: 40%;
+margin-bottom: 50px;
+            }
+
+            ul {
+                display: flex;
+                flex-direction: column;
+                width: 22%;
+                li{
+                    a{
+                        @include font(400, 18, 1);  
+                    }
+                }
+            }
+        }
+
+
+        .bottom {
+            display: flex;
+            padding: 20px 0 40px;
+            .left {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 75%;
+
+                .logo {
+                    width: 90px;
+                }
+
+                ul {
+                    display: flex;
+                    align-items: center;
+                    width: 70%;
+                    justify-content: space-between;
+
+                    li {
+                        width: 47%;
+                    }
+                }
+            }
+
+            .social-media {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 30%;
+            }
+        }
+    }
+}
+}
+
+
+
+
+
+@media(max-width:550px){
+    .footer {
+    background-color: $brend-color;
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+
+        .info {
+            display:flex;
+            flex-wrap: wrap;
+            width: 100%;
+            justify-content: space-between;
+            padding: 40px 0 70px;
+
+            .search {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+margin-bottom: 50px;
+            }
+
+            ul {
+                display: flex;
+                flex-direction: column;
+                width: 45%;
+            }
+        }
+
+
+        .bottom {
+            display: flex;
+            padding: 20px 0 40px;
+            .left {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 30%;
+
+                .logo {
+                    width: 90px;
+                }
+
+                ul {
+                    display: none;
+                    align-items: center;
+                    width: 70%;
+                    justify-content: space-between;
+
+                    li {
+                        width: 40%;
+                    }
+                }
+            }
+
+            .social-media {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 50%;
+            }
+        }
+    }
+}
+}

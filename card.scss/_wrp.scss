@@ -1,0 +1,79 @@
+.wrp{background-color: rgb(232, 242, 251);
+    .container{display: flex;
+        position: relative;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100vh;
+        margin: 0 auto;
+        padding: 0 20px;
+        .card{
+            background-color: rgb(226, 239, 252);
+            box-shadow: 0 0 16px rgb(113, 113, 113);
+            margin: 0 auto;
+            width: 440px;
+            border-radius: 20px;
+            padding: 10px;
+
+    &:hover{
+        transform: translateY(-5px);
+        transition: all 0.3 ease-in-out;
+        box-shadow: 0 5px 16px rgb(113, 113, 113);
+    }
+    .card__img{border-radius: 20px;
+        box-shadow: 0 0 6px rgb(36, 35, 35);
+        width: 100%;
+
+    }
+    .name{
+        color: $brend-color;
+        @include font(500, 20, 1.2);
+        padding: 20px 0 0 20px;
+    }
+    .info{display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 30px 20px 20px 20px;
+        .price{width: 100px;
+            @include font(500, 24, 1);
+            color: $brend-color;
+         text-shadow: 1px 2px 4px rgba(255, 0, 0, 0.4);
+        }
+        .fa-cart-shopping{display: flex;
+            font-size: 21px;
+            width: 30px;
+              text-shadow: 1px 2px 4px rgba(255, 0, 0, 0.4);
+              cursor: pointer;
+              &:hover{
+                  transform:scale(1.4) translateY(4px) rotate(360deg);
+                transition: all 0.5s ease-in-out;
+                color: rgb(248, 3, 3);
+                text-shadow: 1px 2px 20px rgba(10, 10, 10, 0.4);
+              }
+        }
+    }
+        }
+
+        .back{
+            top: 50px;
+right: 100px;
+            position: absolute;
+            width: 100px;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid $border-color;
+            border-radius: 6px;
+            background-color: greenyellow;
+            color: $brend-color;
+            @include font(600, 20, 1);
+            box-shadow: 0 0 8px gray;
+            &:hover{
+                transform: scale(1.1);
+                transform: translateY(4px) rotate(360deg);
+                transition: all 0.5s ease-in-out;
+                box-shadow: 0 0 20px rgb(242, 250, 3);
+            }
+        }
+    }
+}
